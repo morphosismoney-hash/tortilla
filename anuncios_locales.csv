@@ -1,0 +1,26 @@
+id,fecha,ciudad,dudoso,medio,url,fecha_consulta
+A014,2021-03-03,Culiacán,False,Luz Noticias,https://www.luznoticias.mx/2021-03-03/sinaloa/por-aumento-en-el-precio-del-gas-y-la-harina-subio-la-tortilla-rafael-uriarte/110676,2026-11-29
+A017,2021-06-30,Culiacán,False,Luz Noticias,https://www.luznoticias.mx/2021-06-30/sinaloa/atencion-hasta-22-pesos-podria-costar-la-tortilla-en-sinaloa/119023,2026-11-29
+A018,2021-07-02,Campeche,False,Por Esto!,https://www.poresto.com/campeche/2021/7/2/precio-de-la-tortilla-no-excedera-los-21-pesos-en-la-capital-de-campeche.html,2026-11-29
+A020,2021-10-19,Nuevo Laredo,True,Posta,https://www.posta.com.mx/tamaulipas/aumentaria-la-tortilla-en-la-frontera/28840,2026-11-29
+A021,2022-01-29,Chetumal,False,Ruptura 360,https://ruptura360.mx/el-estado/aumento-gradual-precio-tortilla-chetumal/,2026-11-29
+A024,2022-08-02,Mexicali,False,Semanario Zeta,https://zetatijuana.com/2022/08/aumenta-hasta-2-pesos-el-kilogramo-de-tortilla-en-bc/,2026-11-29
+A024,2022-08-02,Tijuana,False,Semanario Zeta,https://zetatijuana.com/2022/08/aumenta-hasta-2-pesos-el-kilogramo-de-tortilla-en-bc/,2026-11-29
+A027,2022-10-17,D.F.,True,Forbes México,https://www.forbes.com.mx/plan-contra-inflacion-de-amlo-no-hara-que-baje-el-precio-de-la-tortilla-red-de-maiz/,2026-11-29
+A027,2022-10-17,ZM D.F.,True,Forbes México,https://www.forbes.com.mx/plan-contra-inflacion-de-amlo-no-hara-que-baje-el-precio-de-la-tortilla-red-de-maiz/,2026-11-29
+A031,2023-03-17,Chetumal,False,Ruptura 360,https://ruptura360.mx/el-estado/precio-tortilla-30-pesos/,2026-11-29
+A032,2023-03-22,D.F.,False,UnoTV,https://www.unotv.com/negocios/precio-de-tortilla-aumentara-preven-productores/,2026-11-29
+A032,2023-03-22,ZM D.F.,False,UnoTV,https://www.unotv.com/negocios/precio-de-tortilla-aumentara-preven-productores/,2026-11-29
+A037,2025-01-15,D.F.,False,Publimetro,https://www.publimetro.com.mx/noticias/2025/01/16/carisima-precio-de-la-tortilla-costara-3-pesos-mas-en-los-proximos-dias/,2026-11-29
+A037,2025-01-15,ZM D.F.,False,Publimetro,https://www.publimetro.com.mx/noticias/2025/01/16/carisima-precio-de-la-tortilla-costara-3-pesos-mas-en-los-proximos-dias/,2026-11-29
+A037,2025-01-15,Toluca,False,Publimetro,https://www.publimetro.com.mx/noticias/2025/01/16/carisima-precio-de-la-tortilla-costara-3-pesos-mas-en-los-proximos-dias/,2026-11-29
+A038,2025-01-28,Colima,True,UnoTV,https://www.unotv.com/estados/colima/que-se-sabe-sobre-el-aumento-en-el-precio-del-kilo-de-tortillas-en-colima/,2026-11-29
+A043,2025-08-27,D.F.,False,Publimetro,https://www.publimetro.com.mx/noticias/2025/08/28/comer-tacos-nuevo-simbolo-de-estatus-la-tortilla-sube-a-24-pesos-el-kilo/,2026-11-29
+A043,2025-08-27,ZM D.F.,False,Publimetro,https://www.publimetro.com.mx/noticias/2025/08/28/comer-tacos-nuevo-simbolo-de-estatus-la-tortilla-sube-a-24-pesos-el-kilo/,2026-11-29
+A043,2025-08-27,Toluca,False,Publimetro,https://www.publimetro.com.mx/noticias/2025/08/28/comer-tacos-nuevo-simbolo-de-estatus-la-tortilla-sube-a-24-pesos-el-kilo/,2026-11-29
+A044,2025-12-04,Chetumal,True,Por Esto!,https://www.poresto.com/quintana-roo/chetumal/2025/12/4/anuncian-incremento-de-2-pesos-al-kilo-de-tortilla-en-chetumal-ciudadania-manifiesta-su-inconformidad.html,2026-11-29
+A055,2026-04-15,Monterrey,False,Publimetro Nuevo León,https://www.publimetro.com.mx/nuevo-leon/2026/04/15/nos-orillaron-a-eso-precio-de-la-tortilla-en-nl-llegara-hasta-los-29-pesos-por-kilo/,2026-11-29
+A055,2026-04-15,ZM Monterrey,False,Publimetro Nuevo León,https://www.publimetro.com.mx/nuevo-leon/2026/04/15/nos-orillaron-a-eso-precio-de-la-tortilla-en-nl-llegara-hasta-los-29-pesos-por-kilo/,2026-11-29
+A056,2026-04-15,Veracruz,False,N+ Veracruz,https://www.nmas.com.mx/veracruz/subira-precio-tortilla-veracruz-2026-a-partir-de-cuando-cuanto-costara-kilo-aumento/,2026-11-29
+A063,2026-05-28,Nuevo Laredo,True,Posta,https://www.posta.com.mx/tamaulipas/aumento-del-precio-de-la-tortilla-en-tamaulipas-alcanza-32-pesos/vl2209269,2026-11-29
+A064,2026-09-24,Cuernavaca,True,Excélsior,https://www.excelsior.com.mx/nacional/bye-chilaquiles-morelos-sube-kilo-treinta-pesos,2026-11-29
